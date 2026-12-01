@@ -101,3 +101,38 @@ body {
   .facts {grid-area: 2 / span 1;}
   .footer {grid-area: 3 / span 6;}
 }
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  display: block;
+}
+
+.content button {
+  background-color: purple;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.content button:hover {
+  background-color: #0099cc;
+}
+
+#gallery {
+  background-color: beige;
+  padding: 10px;
+}
+
+#gallery h2 {
+  color: purple;
+  text-align: center;
+}
+
+#gallery img {
+  max-width: 100%;
+  height: auto;
+}
