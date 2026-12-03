@@ -145,7 +145,6 @@ h1, h2 {
 
 #gallery {
   background-color: beige;
-  padding: 10px;
 }
 
 #gallery h2 {
@@ -199,7 +198,6 @@ h1, h2 {
 
 #contact {
   background-color: pink;
-  padding: 10px;
   text-align: center;
   margin-top: 10px;
 }
@@ -214,11 +212,11 @@ h1, h2 {
 }
 
 footer {
-  background-color: #c3c3c3;
+  background-color: #6a4fa8;
   color: #0a0a0a;
   text-align: center;
   padding: 10px;
-  margin-top: 10px;
+  margin-top: 15px;
 }
 
 footer a {
@@ -232,6 +230,10 @@ footer a {
   border-color: #ffffff #808080 #808080 #ffffff;
   padding: 0 10px 10px 10px;
   box-shadow: 4px 4px 0 #0a0a0a;
+}
+
+.header {
+  color: #6a4fa8;
 }
 
 .titlebar {
@@ -252,4 +254,25 @@ footer a {
   padding: 0 5px;
   margin-left: 3px;
   border: 1px solid #808080;
+}
+
+#gallery,
+#contact {
+  background-color: #c3c3c3;
+  margin-top: 15px;
+}
+
+#gallery h2,
+#contact h2 {
+  color: #6a4fa8;
+  font-size: 30px;
+}
+
+.btn95 {
+  display: inline-block;
+  background-color: #c3c3c3;
+  border: 3px solid;
+  border-color: #ffffff #0a0a0a #0a0a0a #ffffff;
+  padding: 6px 15px;
+  text-decoration: none;
 }
