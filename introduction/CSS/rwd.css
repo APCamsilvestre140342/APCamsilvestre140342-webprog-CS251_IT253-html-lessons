@@ -29,13 +29,14 @@ h1, h2 {
 
 .header {
   grid-area: header;
-  background-color: purple;
+  background-color: #c3c3c3;
   text-align: center;
-  color: #ffffff;
+  color: #6a4fa8;
 }
 
 .header > h1 {
-  font-size: 40px;
+  font-size: 48px;
+  margin: 10px 0;
 }
 
 .menu {
@@ -51,12 +52,14 @@ h1, h2 {
 .menu li {
   padding: 8px;
   margin-bottom: 7px;
-  background-color: #33b5e5;
+  background-color: #6a4fa8;
   color: #ffffff;
+  border: 2px solid;
+  border-color: #ffffff #0a0a0a #0a0a0a #ffffff;
 }
 
 .menu li:hover {
-  background-color: #0099cc;
+  background-color: #ec70aa;
 }
   
 .content {
@@ -64,8 +67,14 @@ h1, h2 {
 }
 
 .content > h1 {
-  font-size: 30px;
+  font-size: 38px;
   margin-bottom: 7px;
+  color: #6a4fa8;
+}
+
+.content > h2 {
+  color: #6a4fa8;
+  font-size: 28px;
 }
 
 .content > p {
@@ -74,17 +83,20 @@ h1, h2 {
 
 .facts {
   grid-area: facts;
-  border: 1px solid #0099cc;
-  background-color: beige;
+  border: 3px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  background-color: #c3c3c3;
   padding: 10px;
 }
 
-.facts > h2 {
-  font-size: 20px;
-}
 
 .facts li {
   margin-bottom: 5px;
+}
+
+.facts > h2,
+.footer > h2 {
+  font-size: 26px;
 }
 
 .footer {
@@ -117,17 +129,18 @@ h1, h2 {
 }
 
 .content button {
-  background-color: purple;
-  color: #ffffff;
-  border: none;
+  background-color: #c3c3c3;
+  color: #0a0a0a;
   padding: 10px 20px;
   font-size: 16px;
-  border-radius: 5px;
+  border-radius: 0;
   cursor: pointer;
+  border: 3px solid;
+  border-color: #ffffff #0a0a0a #0a0a0a #ffffff;
 }
 
 .content button:hover {
-  background-color: #0099cc;
+  background-color: #ffcd3c;
 }
 
 #gallery {
@@ -148,8 +161,7 @@ h1, h2 {
 .profile-pic {
   width: 150px;
   height: 150px;
-  border-radius: 50%;
-  border: 5px solid #ffffff;
+  border: 5px solid #ec70aa;
   object-fit: cover;
   margin-top: 15px;
 }
@@ -157,7 +169,7 @@ h1, h2 {
 .tagline {
   font-style: italic;
   margin-top: 0;
-  padding-bottom: 15px;
+  padding-bottom: 5px;
 }
 
 .content > h2 {
@@ -174,13 +186,13 @@ h1, h2 {
 
 .info-table th,
 .info-table td {
-  border: 1px solid #0099cc;
+  border: 1px solid #808080;
   padding: 8px;
   text-align: left;
 }
 
 .info-table th {
-  background-color: #33b5e5;
+  background-color: #6a4fa8;
   color: #ffffff;
   width: 35%;
 }
@@ -202,8 +214,8 @@ h1, h2 {
 }
 
 footer {
-  background-color: purple;
-  color: #ffffff;
+  background-color: #c3c3c3;
+  color: #0a0a0a;
   text-align: center;
   padding: 10px;
   margin-top: 10px;
