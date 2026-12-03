@@ -23,8 +23,8 @@ h1, h2 {
     'main'
     'facts'
     'footer';
-  background-color: pink;
-  gap: 10px;  
+  background-color: transparent;
+  gap: 15px;
 }
 
 .header {
@@ -211,4 +211,33 @@ footer {
 
 footer a {
   color: #ffffff;
+}
+
+.window {
+  background-color: #c3c3c3;
+  color: #0a0a0a;
+  border: 3px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  padding: 0 10px 10px 10px;
+  box-shadow: 4px 4px 0 #0a0a0a;
+}
+
+.titlebar {
+  background: linear-gradient(to right, #6a4fa8, #ec70aa);
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: left;
+  padding: 4px 6px;
+  margin: 0 -10px 10px -10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.t-btns span {
+  background-color: #c3c3c3;
+  color: #0a0a0a;
+  padding: 0 5px;
+  margin-left: 3px;
+  border: 1px solid #808080;
 }
