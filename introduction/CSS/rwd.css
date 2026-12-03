@@ -3,8 +3,16 @@
 }
 
 body {
-  font-family: "Lucida Sans", sans-serif;
+  font-family: Tahoma, Verdana, sans-serif;
   font-size: 17px;
+  background-color: #1f8a8a;
+  margin: 0;
+  padding: 15px;
+  padding-bottom: 60px;
+}
+
+h1, h2 {
+  font-family: "VT323", monospace;
 }
 
 .grid-container {
