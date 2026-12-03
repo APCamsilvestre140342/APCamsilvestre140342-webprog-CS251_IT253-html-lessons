@@ -171,11 +171,6 @@ h1, h2 {
   padding-bottom: 5px;
 }
 
-.content > h2 {
-  color: purple;
-  font-size: 22px;
-}
-
 .info-table {
   border-collapse: collapse;
   width: 100%;
@@ -275,4 +270,33 @@ footer a {
   border-color: #ffffff #0a0a0a #0a0a0a #ffffff;
   padding: 6px 15px;
   text-decoration: none;
+}
+
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #c3c3c3;
+  border-top: 3px solid #ffffff;
+  padding: 6px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.start-btn {
+  font-weight: bold;
+  color: #0a0a0a;
+  text-decoration: none;
+  background-color: #c3c3c3;
+  border: 3px solid;
+  border-color: #ffffff #0a0a0a #0a0a0a #ffffff;
+  padding: 3px 12px;
+}
+
+.clock {
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 3px 10px;
 }
