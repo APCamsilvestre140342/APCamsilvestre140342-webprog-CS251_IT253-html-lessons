@@ -2,34 +2,72 @@
 <html lang="en">
  
 <head>
-    <link rel="stylesheet" href="CSS/rwd.css?version=0.1">
+    <link rel="stylesheet" href="CSS/rwd.css?version=0.2">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="description" content="My personal profile webpage">
-	<title>My Personal Profile</title>
+	<title>My Personal Profile</title>  
 </head>
- 
+
 <body>
 <script src="js/myScript.js"></script>
 
 <div class="grid-container">
 
-<div class="header" id="top"><h1>Hello, I’m Anika Marie Silvestre</h1></div>
+<div class="header" id="top">
+  <img src="https://raw.githubusercontent.com/APCamsilvestre140342/APCamsilvestre140342-webprog-CS251_IT253-html-lessons/refs/heads/main/introduction/Graduation%20Picture.jpg" alt="Picture of Anika Marie Silvestre" class="profile-pic">
+  <h1>Hello, I’m Anika Marie Silvestre</h1>
+  <p class="tagline">2nd Year BSIT Student | Asia Pacific College | Future Web Developer</p>
+</div>
 
 <div class="menu">
   <ul>
     <li><a href="#about">About Me</a></li>
     <li><a href="#hobbies">Hobbies</a></li>
+    <li><a href="#learning">What I'm Learning</a></li>
     <li><a href="#goals">Goals</a></li>
     <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact Me</a></li>
   </ul>
 </div>
 
 <div class="content" id="about">
   <h1>About Me</h1>
-  <p>Hi! I am a 1st year BS Information Technology student at Asia Pacific College (2025 - 2029).</p>
+  <p>Hi! I am a <b>2nd year BS Information Technology</b> student at <b>Asia Pacific College</b> (2025 - 2029).</p>
   <p>I graduated from Manuel A. Roxas High School in 2024. In school I joined Girl Scouts and I was also a class officer and a muse.</p>
+
+  <h2>My Basic Info</h2>
+  <table class="info-table">
+    <tr>
+      <th>Name</th>
+      <td>Anika Marie Silvestre</td>
+    </tr>
+    <tr>
+      <th>Course</th>
+      <td>BS Information Technology</td>
+    </tr>
+    <tr>
+      <th>Year Level</th>
+      <td>2nd Year</td>
+    </tr>
+    <tr>
+      <th>School</th>
+      <td>Asia Pacific College</td>
+    </tr>
+    <tr>
+      <th>High School</th>
+      <td>Manuel A. Roxas High School (2024)</td>
+    </tr>
+  </table>
+
+  <h2 id="learning">What I'm Learning</h2>
+  <ol>
+    <li><b>HTML</b> - for the structure of my website</li>
+    <li><b>CSS</b> - for the colors and design</li>
+    <li><b>JavaScript</b> - for the button on this page</li>
+    <li><b>Git and GitHub</b> - for saving and hosting my website</li>
+  </ol>
+
   <p id="demo">Click the button to see a message from me.</p>
   <button type="button" onclick="myFunction()">Click Me</button>
 </div>
@@ -49,13 +87,14 @@
   <h2>My Goals In Life / Dreams</h2>
   <p>To finish this course and to get a job.</p>
   <p>To have a successful life.</p>
+  <p>To get better at making websites every week.</p>
 </div>
 
 </div>
 
 	<div>
         <main>
- 
+
             <section id="gallery">
                 <h2>Picture Gallery</h2>
                 <table border="1" cellpadding="8" cellspacing="0" width="100%">
@@ -169,9 +208,15 @@
                 </table>
             </section>
 
+            <section id="contact">
+                <h2>Contact Me</h2>
+                <p>You can see my projects on my GitHub:</p>
+                <p><a href="https://github.com/APCamsilvestre140342" target="_blank" rel="noopener noreferrer">github.com/APCamsilvestre140342</a></p>
+            </section>
+
         </main>
         <footer>
-            <p>Made with curiosity and HTML. <a href="#top">Back to top ↑</a></p>
+            <p>&copy; 2026 Anika Marie Silvestre. Made with curiosity and HTML. <a href="#top">Back to top ↑</a></p>
         </footer>
     </div>
 </body>
