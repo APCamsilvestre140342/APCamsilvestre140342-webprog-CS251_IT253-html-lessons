@@ -297,12 +297,17 @@ footer a {
   padding: 3px 10px;
 }
 
-
-
 .test {
   color: white;
 }
 
-.liveshare-note{
+.liveshare-note {
   font-family: Georgia, serif;
+  background-color: #ffffff;
+  color: blue;
+  padding: 10px;
+  margin-bottom: 15px;
+  text-align: center;
+  border: 4px solid blue;
+
 }
