@@ -301,6 +301,29 @@ footer a {
   color: white;
 }
 
+.filters {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.filter {
+  border: 2px solid #6a4fa8;
+  background-color: transparent;
+  color: #0a0a0a;
+  border-radius: 20px;
+  padding: 6px 20px;
+  margin: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter.active,
+.filter:hover {
+  background-color: #6a4fa8;
+  color: #ffffff;
+}
+
 .frame {
   display: block;
   position: relative;
@@ -328,4 +351,13 @@ footer a {
   font-weight: 600;
   text-align: left;
   background: linear-gradient(transparent, rgba(106, 79, 168, 0.9));
+}
+
+.frame:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.35);
+}
+
+#gallery .frame:hover img {
+  transform: scale(1.1);
 }
