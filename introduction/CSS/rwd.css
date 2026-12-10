@@ -313,8 +313,9 @@ footer a {
   border-radius: 20px;
   padding: 6px 20px;
   margin: 5px;
-  font-size: 16px;
-  font-weight: 600;
+  font-family: "VT323", monospace;
+  font-size: 22px;
+  font-weight: normal;
   cursor: pointer;
 }
 
@@ -350,7 +351,9 @@ footer a {
   width: 100%;
   padding: 10px;
   color: #ffffff;
-  font-weight: 600;
+  font-family: "VT323", monospace;
+  font-size: 22px;
+  font-weight: normal;
   text-align: left;
   background: linear-gradient(transparent, rgba(106, 79, 168, 0.9));
 }
