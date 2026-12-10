@@ -21,3 +21,30 @@ function showClock() {
 }
 
 setInterval(showClock, 1000);
+
+function filterPhotos(category, button) {
+  let buttons = document.querySelectorAll(".filter");
+  buttons.forEach(function (b) {
+    b.classList.remove("active");
+  });
+  button.classList.add("active");
+
+  let photos = document.querySelectorAll(".photo");
+  photos.forEach(function (photo) {
+    if (category === "all" || photo.getAttribute("data-cat") === category) {
+      photo.classList.remove("hide");
+    } else {
+      photo.classList.add("hide");
+    }
+  });
+
+  let rows = document.querySelectorAll("#gallery tr");
+  rows.forEach(function (row) {
+    let shown = row.querySelectorAll(".photo:not(.hide)");
+    if (shown.length === 0) {
+      row.classList.add("hide");
+    } else {
+      row.classList.remove("hide");
+    }
+  });
+}

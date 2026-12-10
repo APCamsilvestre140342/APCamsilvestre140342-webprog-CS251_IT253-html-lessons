@@ -361,3 +361,11 @@ footer a {
 #gallery .frame:hover img {
   transform: scale(1.1);
 }
+
+.hide {
+  display: none;
+}
+
+#gallery table {
+  table-layout: fixed;
+}
