@@ -464,3 +464,22 @@ footer a {
     gap: 20px;
   }
 }
+
+@media (max-width: 600px) {
+  #gallery tr {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  #gallery td {
+    width: 50%;
+  }
+
+  #gallery .frame img {
+    height: 180px;
+  }
+
+  .frame-title {
+    font-size: 18px;
+  }
+}
