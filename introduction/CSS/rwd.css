@@ -367,10 +367,6 @@ footer a {
   transform: scale(1.05);
 }
 
-.hide {
-  display: none;
-}
-
 #gallery table {
   table-layout: fixed;
 }

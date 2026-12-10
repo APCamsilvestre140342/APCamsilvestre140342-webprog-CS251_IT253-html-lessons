@@ -22,6 +22,8 @@ function showClock() {
 
 setInterval(showClock, 1000);
 
+let allPhotos = [];
+
 function filterPhotos(category, button) {
   let buttons = document.querySelectorAll(".filter");
   buttons.forEach(function (b) {
@@ -29,22 +31,28 @@ function filterPhotos(category, button) {
   });
   button.classList.add("active");
 
-  let photos = document.querySelectorAll(".photo");
-  photos.forEach(function (photo) {
+  if (allPhotos.length === 0) {
+    allPhotos = Array.from(document.querySelectorAll(".photo"));
+  }
+
+  let table = document.querySelector("#gallery tbody");
+  table.innerHTML = "";
+  let row = null;
+  let count = 0;
+
+  allPhotos.forEach(function (photo) {
     if (category === "all" || photo.getAttribute("data-cat") === category) {
-      photo.classList.remove("hide");
-    } else {
-      photo.classList.add("hide");
+      if (count % 4 === 0) {
+        row = document.createElement("tr");
+        table.appendChild(row);
+      }
+      row.appendChild(photo);
+      count++;
     }
   });
 
-  let rows = document.querySelectorAll("#gallery tr");
-  rows.forEach(function (row) {
-    let shown = row.querySelectorAll(".photo:not(.hide)");
-    if (shown.length === 0) {
-      row.classList.add("hide");
-    } else {
-      row.classList.remove("hide");
-    }
-  });
+  while (count % 4 !== 0) {
+    row.appendChild(document.createElement("td"));
+    count++;
+  }
 }
