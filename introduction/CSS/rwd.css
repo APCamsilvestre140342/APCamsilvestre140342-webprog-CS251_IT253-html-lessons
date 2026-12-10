@@ -370,3 +370,97 @@ footer a {
 #gallery table {
   table-layout: fixed;
 }
+
+#music {
+  margin-top: 15px;
+}
+
+.player {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: #1c1528;
+  border-radius: 20px;
+  padding: 30px 40px;
+}
+
+.record {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 6px solid #ec70aa;
+  background: repeating-radial-gradient(#1a1a1a 0px, #1a1a1a 3px, #2a2a2a 4px, #1a1a1a 5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  animation: spin 4s linear infinite;
+  animation-play-state: paused;
+}
+
+.record.spinning {
+  animation-play-state: running;
+}
+
+.record-center {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ffcd3c;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.now-playing {
+  color: #b9a8d8;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+#music .song-artist {
+  font-family: "VT323", monospace;
+  color: #ffffff;
+  font-size: 64px;
+  margin: 0;
+  line-height: 1;
+}
+
+.song-title {
+  color: #ec70aa;
+  margin: 5px 0 15px 0;
+}
+
+.player-btn {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: none;
+  background-color: #33284a;
+  color: #ffffff;
+  font-size: 18px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.player-btn:hover {
+  background-color: #4a3a6a;
+}
+
+.play-btn {
+  background-color: #ec70aa;
+}
+
+.play-btn:hover {
+  background-color: #f08fbd;
+}
+
+@media (max-width: 600px) {
+  .player {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+}

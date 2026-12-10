@@ -56,3 +56,37 @@ function filterPhotos(category, button) {
     count++;
   }
 }
+
+function playPause() {
+  let song = document.getElementById("song");
+  let playBtn = document.getElementById("playBtn");
+  let record = document.getElementById("record");
+
+  if (song.paused) {
+    song.play();
+    playBtn.innerHTML = "⏸";
+    playBtn.title = "Pause";
+    record.classList.add("spinning");
+  } else {
+    song.pause();
+    playBtn.innerHTML = "▶";
+    playBtn.title = "Play";
+    record.classList.remove("spinning");
+  }
+}
+
+function backSong() {
+  let song = document.getElementById("song");
+  song.currentTime = song.currentTime - 10;
+}
+
+function forwardSong() {
+  let song = document.getElementById("song");
+  song.currentTime = song.currentTime + 10;
+}
+
+function songEnded() {
+  document.getElementById("playBtn").innerHTML = "▶";
+  document.getElementById("playBtn").title = "Play";
+  document.getElementById("record").classList.remove("spinning");
+}
