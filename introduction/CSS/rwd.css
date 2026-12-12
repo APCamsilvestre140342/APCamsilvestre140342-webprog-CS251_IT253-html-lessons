@@ -565,12 +565,12 @@ footer a {
 
 .photo-modal .btn-primary {
   background-color: #6a4fa8;
-  border-color: #6a4fa8;
+  border-color: transparent;
 }
 
 .photo-modal .btn-primary:hover {
   background-color: #ec70aa;
-  border-color: #ec70aa;
+  border-color: transparent;
 }
 
 .menu ul {
@@ -613,6 +613,17 @@ footer a {
 
 .facts li {
   margin-bottom: 0;
+}
+
+#gallery table {
+  width: 100%;
+  border: 1px outset;
+}
+
+#gallery td {
+  padding: 8px;
+  text-align: center;
+  vertical-align: top;
 }
 
 #guestbook {

@@ -139,11 +139,11 @@ const PhotoGallery = {
       </button>
     </div>
 
-    <table border="1" cellpadding="8" cellspacing="0" width="100%">
+    <table class="gallery-table">
       <caption><b>My pictures</b></caption>
       <tbody>
         <tr v-for="row in rows">
-          <td class="photo" v-for="photo in row" align="center" valign="top">
+          <td class="photo" v-for="photo in row">
             <photo-card :photo="photo" @open="openPhoto"></photo-card>
           </td>
           <td v-for="n in 4 - row.length"></td>
