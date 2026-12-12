@@ -614,3 +614,82 @@ footer a {
 .facts li {
   margin-bottom: 0;
 }
+
+#guestbook {
+  margin-top: 15px;
+}
+
+#guestbook h2,
+#credits h2 {
+  color: #6a4fa8;
+  font-size: 30px;
+  text-align: center;
+}
+
+.center-text {
+  text-align: center;
+}
+
+.guestbook {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .guestbook {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.guest-form,
+.guest-list {
+  background-color: #ffffff;
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 15px;
+}
+
+.guest-form .form-label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.guest-form .btn95 {
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.guest-list h3 {
+  font-family: "VT323", monospace;
+  color: #6a4fa8;
+  font-size: 26px;
+  margin-top: 0;
+}
+
+.comment-card {
+  border-left: 5px solid #ec70aa;
+  background-color: #f3eefb;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+}
+
+.comment-top {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+}
+
+.comment-stars {
+  color: #ec70aa;
+}
+
+.comment-text {
+  margin: 5px 0;
+}
+
+.comment-info {
+  font-size: 13px;
+  color: #555555;
+  margin: 0;
+}
