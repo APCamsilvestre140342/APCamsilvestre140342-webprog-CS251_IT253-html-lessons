@@ -572,3 +572,45 @@ footer a {
   background-color: #ec70aa;
   border-color: #ec70aa;
 }
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.menu li {
+  flex: 1 1 140px;
+  margin-bottom: 0;
+}
+
+@media (min-width: 600px) {
+  .menu ul {
+    flex-direction: column;
+  }
+
+  .menu li {
+    flex: none;
+  }
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.filter {
+  margin: 0;
+}
+
+.facts ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 5px 20px;
+}
+
+.facts li {
+  margin-bottom: 0;
+}
