@@ -68,9 +68,10 @@ function photoSrc(photo) {
 
 const PhotoCard = {
   props: ["photo"],
+  emits: ["open"],
   methods: { photoSrc },
   template: `
-    <a class="frame" :href="photoSrc(photo)" target="_blank" rel="noopener noreferrer">
+    <a class="frame" :href="photoSrc(photo)" @click.prevent="$emit('open', photo)">
       <img :src="photoSrc(photo)" :alt="photo.title" width="200" loading="lazy">
       <span class="frame-title">{{ photo.title }}</span>
     </a>
@@ -84,6 +85,7 @@ const PhotoGallery = {
     return {
       photos: photos,
       category: "all",
+      selected: photos[0],
       filters: [
         { name: "All", cat: "all" },
         { name: "Elementary", cat: "elem" },
@@ -120,6 +122,12 @@ const PhotoGallery = {
         return this.photos.length;
       }
       return this.photos.filter(photo => photo.cat === cat).length;
+    },
+
+    openPhoto(photo) {
+      this.selected = photo;
+      let popup = bootstrap.Modal.getOrCreateInstance(document.getElementById("photoModal"));
+      popup.show();
     }
   },
 
@@ -136,13 +144,30 @@ const PhotoGallery = {
       <tbody>
         <tr v-for="row in rows">
           <td class="photo" v-for="photo in row" align="center" valign="top">
-            <photo-card :photo="photo"></photo-card>
+            <photo-card :photo="photo" @open="openPhoto"></photo-card>
           </td>
           <td v-for="n in 4 - row.length"></td>
         </tr>
       </tbody>
     </table>
 
+    <div class="modal fade" id="photoModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content photo-modal">
+          <div class="modal-header">
+            <h5 class="modal-title">{{ selected.title }}</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body text-center">
+            <img :src="photoSrc(selected)" :alt="selected.title" class="img-fluid rounded">
+          </div>
+          <div class="modal-footer">
+            <a class="btn btn-outline-secondary" :href="photoSrc(selected)" target="_blank" rel="noopener noreferrer">Open full size ↗</a>
+            <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
   `
 };
 
