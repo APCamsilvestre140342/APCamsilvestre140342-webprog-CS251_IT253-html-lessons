@@ -693,3 +693,23 @@ footer a {
   color: #555555;
   margin: 0;
 }
+
+#credits {
+  margin-top: 15px;
+}
+
+#credits a:link {
+  color: #6a4fa8;
+}
+
+#credits a:visited {
+  color: #8e5cc4;
+}
+
+#credits a:hover {
+  color: #ec70aa;
+}
+
+#credits a:active {
+  color: #d63384;
+}
