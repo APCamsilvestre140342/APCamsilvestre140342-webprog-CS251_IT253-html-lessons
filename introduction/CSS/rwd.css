@@ -644,7 +644,8 @@ footer a {
 
 .guest-form,
 .guest-list {
-  background-color: #ffffff;
+  background: linear-gradient(to right, #6a4fa8, #ec70aa);
+  color: #ffffff;
   border: 2px solid;
   border-color: #808080 #ffffff #ffffff #808080;
   padding: 15px;
@@ -662,14 +663,14 @@ footer a {
 
 .guest-list h3 {
   font-family: "VT323", monospace;
-  color: #6a4fa8;
+  color: #ffffff;
   font-size: 26px;
   margin-top: 0;
 }
 
 .comment-card {
   border-left: 5px solid #ec70aa;
-  background-color: #f3eefb;
+  background-color: #f6f1fc;
   padding: 8px 12px;
   margin-bottom: 10px;
 }
@@ -712,4 +713,23 @@ footer a {
 
 #credits a:active {
   color: #d63384;
+}
+
+.guest-form .form-control,
+.guest-form .form-select {
+  border-color: #b9a8d8;
+}
+
+.comment-card {
+  color: #0a0a0a;
+}
+
+.guest-form .text-danger {
+  color: #ffcd3c !important;
+  font-weight: bold;
+}
+
+.guest-form .text-success {
+  color: #ffffff !important;
+  font-weight: bold;
 }
