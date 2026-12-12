@@ -157,19 +157,24 @@ h1, h2 {
 }
 
 @media (min-width: 600px) {
-  .header {grid-area: 1 / span 6;}
-  .menu {grid-area: 2 / span 1;}
-  .content {grid-area: 2 / span 4;}
-  .facts {grid-area: 3 / span 6;}
-  .footer {grid-area: 4 / span 6;}
+  .grid-container {
+    grid-template-columns: 1fr 4fr;
+    grid-template-areas:
+      'header header'
+      'menu   main'
+      'facts  facts'
+      'footer footer';
+  }
 }
 
 @media (min-width: 768px) {
-  .header {grid-area: 1 / span 6;}
-  .menu {grid-area: 2 / span 1;}
-  .content {grid-area: 2 / span 4;}
-  .facts {grid-area: 2 / span 1;}
-  .footer {grid-area: 3 / span 6;}
+  .grid-container {
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-areas:
+      'header header header'
+      'menu   main   facts'
+      'footer footer footer';
+  }
 }
 
 .menu a {
